@@ -60,6 +60,11 @@ For instance, to solve the Multi-Agent RockSample problem with VOPP, use
 python <VOPP_DIR>/run_vopp.py --config <VOPP_DIR>/configs/ma_rocksample.yaml
 ```
 
+To run VOPP on the CPU, simply set the device parameter to cpu:
+```bash
+python <VOPP_DIR>/run_vopp.py --config <VOPP_DIR>/configs/ma_rocksample.yaml --device cpu
+```
+
 ## Implementing new POMDP problems
 
 ### 1. Define a generative model
