@@ -278,7 +278,7 @@ def _apply_sense_far_penalty(value, action, agent_pos, rock_pos, alive_mask, num
     if m == 0:
         return value  # no rocks to sense
 
-    actions = decode_action_ids(action.squeeze(-1), num_rocks)  
+    actions = decode_action_ids(action.reshape(-1), num_rocks)  
     is_sense = actions >= 5                               # (B,2)
     rock_idx = (actions - 5).clamp(min=0, max=m-1).long()        # (B,2)
 
